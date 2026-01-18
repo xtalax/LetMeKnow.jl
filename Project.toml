@@ -1,0 +1,10 @@
+name = "LetMeKnow"
+uuid = "c20d63de-e8b0-40fb-94da-e124da81bf1d"
+version = "0.1.0"
+authors = ["Alex Jones <alex.jones@juliahub.com>"]
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
